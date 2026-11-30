@@ -1,7 +1,9 @@
-# Money in Law
+# Money in Law — Financial Tools
 
-Static financial health check website: https://moneyinlaw.github.io/
-Consultation opens Google Forms directly in a new tab. LINE destination is unchanged.
-Assessment, recommendations, results and PDF printing run in the browser.
-Legacy consultation popup, submission handler and endpoint configuration were removed.
-No customer records or shared database resources were accessed or deleted.
+Static website: Financial Health Check and Tax Health Check.
+
+Financial calculations run in the browser. No financial inputs are submitted by this site. Contact links open LINE and Google Forms without prefilled financial data.
+
+Tax results are estimates within the stated scope, not filing results. Special allowances entered manually must already meet applicable conditions and caps.
+
+Previous Version 5 commit: 8c239dfa3bc43c0aec8b3b6a5afddbe795a04b8e.
